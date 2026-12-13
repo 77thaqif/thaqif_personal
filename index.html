@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <script>
+    try {
+      if (sessionStorage.getItem('entered') !== '1' && localStorage.getItem('a11y-calm') !== '1' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('pending');
+        setTimeout(function () { document.documentElement.classList.remove('pending'); }, 4000);
+      }
+    } catch (e) {}
+  </script>
+  <style>html.pending{background:#000}html.pending body{visibility:hidden}html.pending #intro{visibility:visible}</style>
+  <link rel="preload" as="image" href="images/bg_1.jpg">
+  <link rel="preload" as="image" href="images/blood_moon.jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Muhammad Thaqif Jazimin Abdullah: debater, trombonist and colour guard from UiTM Kelantan.">
+  <title>Home | Thaqif Jazimin</title>
+  <link rel="icon" type="image/jpeg" href="images/icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond&family=Pirata+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <a class="logo" href="index.html" aria-label="Home">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 11l9-8 9 8"/>
+      <path d="M5 10v10h5v-6h4v6h5V10"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">The Legend</a>
+      <a href="education.html">Studies</a>
+      <a href="gallery.html">Relics</a>
+      <a href="contact.html">Summon Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-text">
+        <p class="hi">Good evening. I am</p>
+        <h1>Muhammad Thaqif Jazimin Abdullah</h1>
+        <span class="tag">DEBATER ✦ TROMBONIST ✦ COLOUR GUARD</span>
+        <p class="sub">By day, a student of Information Management at UiTM Kelantan. After dark, I argue, march and serve.</p>
+        <p class="act"><a class="btn" href="about.html">Read my legend</a></p>
+      </div>
+
+      <div class="stage">
+        <span class="sticker s1">Champion<br>2026</span>
+        <span class="sticker s2">Trombone<br>+ Flag</span>
+        <div class="frame">
+          <img src="images/pfp_1.png" onerror="this.onerror=function(){this.onerror=null;this.src='images/pfp_1.jpeg'};this.src='images/pfp_1.jpg'" alt="Muhammad Thaqif Jazimin Abdullah">
+        </div>
+      </div>
+    </div>
+
+    <section class="doors">
+      <h3>Choose your door</h3>
+      <div class="sets"><a class="setcard" href="gallery.html#debate"><img src="images/deb-rektor.jpg" alt=""><span><b>The Orator</b>Where arguments are won.</span></a><a class="setcard" href="gallery.html#band"><img src="images/band-trombone1.jpg" alt=""><span><b>The Musician</b>Trombone in hand, flag aloft.</span></a><a class="setcard" href="gallery.html#mpp"><img src="images/mpp_cover.jpg" alt=""><span><b>The Councillor</b>Serving the students of UiTMCK.</span></a></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div>
+        <span>Debate ✦ Marching Band ✦ Trombonist ✦ Colour Guard ✦ MPP UiTMCK ✦ Debate ✦ Marching Band ✦ Trombonist ✦ Colour Guard ✦ MPP UiTMCK ✦ </span>
+        <span>Debate ✦ Marching Band ✦ Trombonist ✦ Colour Guard ✦ MPP UiTMCK ✦ Debate ✦ Marching Band ✦ Trombonist ✦ Colour Guard ✦ MPP UiTMCK ✦ </span>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 Muhammad Thaqif Jazimin bin Abdullah</footer>
+  <script src="fx.js"></script>
+</body>
+
+
+</html>
